@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Practice Loop</title>
+    <meta name="description" content="Elementary math sheets for kindergarten through 5th grade. Generate a sheet, grade the work, and practice what was missed.">
+    <meta name="theme-color" content="#1b3f32">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <header class="top">
+      <p class="eyebrow">Kindergarten through 5th grade</p>
+      <h1>Practice Loop</h1>
+      <p class="lede">Pick a grade and topics, make a sheet, grade the work, and come back to what was missed.</p>
+      <p id="mode" class="mode"></p>
+    </header>
+    <div class="layout">
+      <aside id="sidebar"></aside>
+      <main id="main"></main>
+    </div>
+    <input id="file" type="file" accept=".txt,.json,.csv,text/plain,application/json,image/jpeg,image/png,image/webp" multiple hidden>
+    <script type="module" src="/app.js"></script>
+    <noscript><p class="noscript">Practice Loop needs JavaScript to build sheets in this browser.</p></noscript>
+  </body>
+</html>
